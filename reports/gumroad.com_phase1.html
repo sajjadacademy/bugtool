@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EPTool Scan Report - gumroad.com_phase1</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        h1 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #555;
+            margin-top: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        .disclaimer {
+            background-color: #ffeeba;
+            color: #856404;
+            padding: 10px;
+            border: 1px solid #ffeeba;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 3px 7px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            color: white;
+            background-color: #007bff;
+        }
+
+        .narrative-item {
+            border-left: 3px solid #007bff;
+            padding-left: 15px;
+            margin-bottom: 10px;
+        }
+
+        .command-box {
+            background-color: #2b2b2b;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            margin-bottom: 15px;
+        }
+
+        .command-label {
+            font-weight: bold;
+            color: #66d9ef;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .status-success {
+            color: #2ecc71;
+        }
+
+        .status-other {
+            color: #3498db;
+        }
+
+        .float-right {
+            float: right;
+        }
+
+        .mutation-bar {
+            width: 15%;
+            background: #00d2ff;
+            transition: height 0.5s ease;
+        }
+
+        .persist-icon-box {
+            text-align: center;
+            padding: 5px;
+            background: #222;
+            border-radius: 3px;
+            border: 1px solid #333;
+        }
+
+        .persist-active {
+            border: 1px solid #ff00ff;
+        }
+
+        .godmode-box {
+            background: #000;
+            padding: 25px;
+            border: 4px double #ff0000;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 0 20px #ff0000;
+        }
+
+        .godmode-title {
+            color: #ff0000;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin-bottom: 20px;
+        }
+
+        .godmode-stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+            background: #111;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .godmode-card {
+            background: #050505;
+            border: 1px solid #ff0000;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .godmode-header {
+            color: #ff0000;
+            border-bottom: 1px solid #ff0000;
+            margin-top: 0;
+            padding-bottom: 5px;
+        }
+
+        .godmode-enterprise {
+            margin-top: 20px;
+            background: #111;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #f1c40f;
+        }
+
+        .god-badge {
+            color: #fff;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.72em;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="disclaimer">
+            <strong>DISCLAIMER:</strong> This report is for EDUCATIONAL and AUTHORIZED use only.
+        </div>
+        <h1>EPTool Scan Report - gumroad.com_phase1</h1>
+        <p><strong>Target:</strong> gumroad.com_phase1</p>
+        <p><strong>Date:</strong> 2026-02-10 05:49:42</p>
+
+        
+
+        
+
+        
+
+        
+        <div class="section">
+            <h2>Recon Passive</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>subdomains</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>api.target.lab</li>
+                                
+                                <li>dev.target.lab</li>
+                                
+                                <li>vpn.target.lab</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>open_ports</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>80</li>
+                                
+                                <li>443</li>
+                                
+                                <li>8080</li>
+                                
+                                <li>22</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>discovered_dirs</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>/admin</li>
+                                
+                                <li>/api/v1</li>
+                                
+                                <li>/.git</li>
+                                
+                                <li>/backup</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>tech_stack</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>nginx</li>
+                                
+                                <li>Node.js</li>
+                                
+                                <li>Express</li>
+                                
+                                <li>MongoDB</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Lab Info</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>id</td>
+                        <td>
+                            
+                            lab_clone_nginx_3649
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>stack</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>nginx</li>
+                                
+                                <li>Node.js</li>
+                                
+                                <li>Express</li>
+                                
+                                <li>MongoDB</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>status</td>
+                        <td>
+                            
+                            CLONED
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Web Swarm</h2>
+
+            
+            
+            <ul>
+                
+                <li>{'id': 'CVE-2023-XXXX', 'severity': 'medium', 'type': 'XSS', 'path': '/search?q='}</li>
+                
+                <li>{'id': 'SQLi-Generic', 'severity': 'low', 'type': 'SQLi', 'path': '/api/users/1'}</li>
+                
+                <li>{'id': 'RCE-001', 'severity': 'critical', 'type': 'Command Injection', 'path': '/ping?ip=', 'payload': '; cat /etc/passwd'}</li>
+                
+            </ul>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Proofs</h2>
+
+            
+            
+            <ul>
+                
+                <li>proofs/RCE-001_xss.png</li>
+                
+            </ul>
+            
+        </div>
+        
+
+        <div class="footer">
+            Generated by EPTool - Educational Penetration Testing Tool
+        </div>
+    </div>
+</body>
+
+</html>

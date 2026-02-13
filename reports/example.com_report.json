@@ -1,0 +1,29 @@
+{
+    "ip_resolution": {
+        "ipv4": "104.18.26.120",
+        "ipv6": []
+    },
+    "whois_lookup": {
+        "error": "[WinError 10054] An existing connection was forcibly closed by the remote host"
+    },
+    "header_analysis": {
+        "server": "cloudflare",
+        "x_powered_by": "Unknown",
+        "missing_security_headers": [
+            "Strict-Transport-Security",
+            "Content-Security-Policy",
+            "X-Frame-Options",
+            "X-Content-Type-Options",
+            "Referrer-Policy",
+            "Permissions-Policy"
+        ],
+        "present_security_headers": {}
+    },
+    "tech_stack": {
+        "cms": [],
+        "javascript_libraries": [],
+        "web_server": "Unknown",
+        "robots_txt": false,
+        "sitemap_xml": false
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "ip_resolution": {
+        "ipv4": null,
+        "ipv6": []
+    },
+    "whois_lookup": {
+        "error": "Whois command returned no output"
+    },
+    "header_analysis": {
+        "error": "HTTPConnectionPool(host='admin.dvwa.lab', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x000000002D9E0DD0>: Failed to resolve 'admin.dvwa.lab' ([Errno 11001] getaddrinfo failed)\"))"
+    },
+    "tech_stack": {
+        "error": "HTTPConnectionPool(host='admin.dvwa.lab', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPConnection object at 0x000000002D9E1D10>: Failed to resolve 'admin.dvwa.lab' ([Errno 11001] getaddrinfo failed)\"))"
+    },
+    "subdomain_enumeration": [],
+    "directory_bruteforce": []
+}

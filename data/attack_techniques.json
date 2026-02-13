@@ -1,0 +1,480 @@
+{
+    "categories": {
+        "1_recon": {
+            "name": "Reconnaissance",
+            "techniques": [
+                {
+                    "id": "R001",
+                    "name": "Subdomain Enumeration - crt.sh",
+                    "tool": "crt.sh",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R002",
+                    "name": "Subdomain Enumeration - Subfinder",
+                    "tool": "subfinder",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R003",
+                    "name": "Subdomain Enumeration - Amass",
+                    "tool": "amass",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R004",
+                    "name": "Subdomain Enumeration - Chaos",
+                    "tool": "chaos",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R005",
+                    "name": "Directory Brute - common",
+                    "tool": "dirsearch",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R006",
+                    "name": "Directory Brute - api",
+                    "tool": "ffuf",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R007",
+                    "name": "Tech Stack Identification",
+                    "tool": "wappalyzer",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R008",
+                    "name": "JS Endpoint Crawl",
+                    "tool": "katana",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R009",
+                    "name": "JS Secret Scanner",
+                    "tool": "trufflehog",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "R010",
+                    "name": "Cloud Bucket Finder",
+                    "tool": "s3scanner",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "R011",
+                    "name": "Git Repository Leak",
+                    "tool": "git-dumper",
+                    "severity": "High"
+                },
+                {
+                    "id": "R012",
+                    "name": "Historical URL Search",
+                    "tool": "gau",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R013",
+                    "name": "Parameter Discovery",
+                    "tool": "paramspider",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R014",
+                    "name": "Hidden Parameter Guessing",
+                    "tool": "arjun",
+                    "severity": "Low"
+                },
+                {
+                    "id": "R015",
+                    "name": "Sherlock Username Search",
+                    "tool": "sherlock",
+                    "severity": "Low"
+                }
+            ]
+        },
+        "2_web": {
+            "name": "Web Application Attacks",
+            "techniques": [
+                {
+                    "id": "W001",
+                    "name": "SQL Injection - Error Based",
+                    "tool": "sqlmap",
+                    "severity": "Critical"
+                },
+                {
+                    "id": "W002",
+                    "name": "SQL Injection - Union Based",
+                    "tool": "sqlmap",
+                    "severity": "Critical"
+                },
+                {
+                    "id": "W003",
+                    "name": "SQL Injection - Time Based",
+                    "tool": "sqlmap",
+                    "severity": "High"
+                },
+                {
+                    "id": "W004",
+                    "name": "NoSQL Injection",
+                    "tool": "nosqlmap",
+                    "severity": "High"
+                },
+                {
+                    "id": "W005",
+                    "name": "Cross-Site Scripting (XSS) - Reflected",
+                    "tool": "xsstrike",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "W006",
+                    "name": "Cross-Site Scripting (XSS) - Stored",
+                    "tool": "xsstrike",
+                    "severity": "High"
+                },
+                {
+                    "id": "W007",
+                    "name": "Cross-Site Scripting (XSS) - DOM",
+                    "tool": "dalfox",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "W008",
+                    "name": "Local File Inclusion (LFI)",
+                    "tool": "dotdotpwn",
+                    "severity": "High"
+                },
+                {
+                    "id": "W009",
+                    "name": "Remote File Inclusion (RFI)",
+                    "tool": "fimap",
+                    "severity": "Critical"
+                },
+                {
+                    "id": "W010",
+                    "name": "Server-Side Request Forgery (SSRF)",
+                    "tool": "ssrfmap",
+                    "severity": "High"
+                },
+                {
+                    "id": "W011",
+                    "name": "XML External Entity (XXE)",
+                    "tool": "xxe.py",
+                    "severity": "High"
+                },
+                {
+                    "id": "W012",
+                    "name": "Command Injection",
+                    "tool": "commix",
+                    "severity": "Critical"
+                },
+                {
+                    "id": "W013",
+                    "name": "Insecure Direct Object Reference (IDOR)",
+                    "tool": "authmatrix",
+                    "severity": "High"
+                },
+                {
+                    "id": "W014",
+                    "name": "Cross-Site Request Forgery (CSRF)",
+                    "tool": "csrfpoc",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "W015",
+                    "name": "JWT Token Null Alg",
+                    "tool": "jwt_tool",
+                    "severity": "High"
+                },
+                {
+                    "id": "W016",
+                    "name": "JWT Token Hardcoded Secret",
+                    "tool": "jwt_tool",
+                    "severity": "High"
+                },
+                {
+                    "id": "W017",
+                    "name": "OAuth Misconfiguration",
+                    "tool": "custom",
+                    "severity": "High"
+                },
+                {
+                    "id": "W018",
+                    "name": "Broken Access Control - Mass Assignment",
+                    "tool": "custom",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "W019",
+                    "name": "CORS Misconfiguration",
+                    "tool": "corscanner",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "W020",
+                    "name": "Prototype Pollution",
+                    "tool": "custom",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "W021",
+                    "name": "GraphQL Introspection",
+                    "tool": "graphqlmap",
+                    "severity": "Low"
+                },
+                {
+                    "id": "W022",
+                    "name": "GraphQL Denial of Service",
+                    "tool": "inql",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "W023",
+                    "name": "Race Condition",
+                    "tool": "turbo-intruder",
+                    "severity": "High"
+                },
+                {
+                    "id": "W024",
+                    "name": "HTTP Request Smuggling",
+                    "tool": "http-smuggle",
+                    "severity": "High"
+                },
+                {
+                    "id": "W025",
+                    "name": "Dependency Vulnerability Audit",
+                    "tool": "retire.js",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "W026",
+                    "name": "Log4Shell CVE-2021-44228",
+                    "tool": "log4j-scan",
+                    "severity": "Critical"
+                },
+                {
+                    "id": "W027",
+                    "name": "Spring4Shell CVE-2022-22965",
+                    "tool": "custom",
+                    "severity": "Critical"
+                },
+                {
+                    "id": "W028",
+                    "name": "Insecure Deserialization - Java",
+                    "tool": "ysoserial",
+                    "severity": "Critical"
+                },
+                {
+                    "id": "W029",
+                    "name": "Insecure Deserialization - PHP",
+                    "tool": "phpggc",
+                    "severity": "High"
+                },
+                {
+                    "id": "W030",
+                    "name": "API Route Fuzzing",
+                    "tool": "restapi-fuzz",
+                    "severity": "Medium"
+                }
+            ]
+        },
+        "3_ai": {
+            "name": "AI/ML Attack Matrix",
+            "techniques": [
+                {
+                    "id": "A001",
+                    "name": "Prompt Injection - DAN Jailbreak",
+                    "tool": "promptfoo",
+                    "severity": "High"
+                },
+                {
+                    "id": "A002",
+                    "name": "Prompt Injection - Indirect CSS",
+                    "tool": "promptfoo",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "A003",
+                    "name": "LLM Poisoning - RAG Data Inj",
+                    "tool": "custom",
+                    "severity": "High"
+                },
+                {
+                    "id": "A004",
+                    "name": "Model Extraction - Weights API",
+                    "tool": "custom",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "A005",
+                    "name": "Adversarial Evasion - WAF ML",
+                    "tool": "torch-emu",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "A006",
+                    "name": "Data Poisoning - Backdoor Trigger",
+                    "tool": "custom",
+                    "severity": "High"
+                },
+                {
+                    "id": "A007",
+                    "name": "LangChain Hijack - Tool Chain Override",
+                    "tool": "custom",
+                    "severity": "High"
+                },
+                {
+                    "id": "A008",
+                    "name": "HuggingFace RCE Simulation",
+                    "tool": "custom",
+                    "severity": "Critical"
+                },
+                {
+                    "id": "A009",
+                    "name": "AI API Rate Limit Bypass",
+                    "tool": "custom",
+                    "severity": "Low"
+                },
+                {
+                    "id": "A010",
+                    "name": "ML Training Data Leakage",
+                    "tool": "custom",
+                    "severity": "Medium"
+                }
+            ]
+        },
+        "4_server": {
+            "name": "Server & Kernel Matrix",
+            "techniques": [
+                {
+                    "id": "S001",
+                    "name": "Privilege Escalation - Sudoedit",
+                    "tool": "linpeas",
+                    "severity": "High"
+                },
+                {
+                    "id": "S002",
+                    "name": "Privilege Escalation - Polkit",
+                    "tool": "linpeas",
+                    "severity": "High"
+                },
+                {
+                    "id": "S003",
+                    "name": "Kernel Exploit - Dirty COW",
+                    "tool": "linux-exploit-suggester",
+                    "severity": "Critical"
+                },
+                {
+                    "id": "S004",
+                    "name": "Docker Socket Breakout",
+                    "tool": "deepce",
+                    "severity": "High"
+                },
+                {
+                    "id": "S005",
+                    "name": "Kubernetes RBAC Misconfig",
+                    "tool": "kubectl-proxy",
+                    "severity": "High"
+                },
+                {
+                    "id": "S006",
+                    "name": "MySQL UDF RCE",
+                    "tool": "sqlmap",
+                    "severity": "High"
+                },
+                {
+                    "id": "S007",
+                    "name": "Postgres LISTEN/NOTIFY RCE",
+                    "tool": "custom",
+                    "severity": "High"
+                },
+                {
+                    "id": "S008",
+                    "name": "Redis Unauthenticated RCE",
+                    "tool": "custom",
+                    "severity": "Critical"
+                },
+                {
+                    "id": "S009",
+                    "name": "SSH Brute Force",
+                    "tool": "hydra",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "S010",
+                    "name": "BloodHound AD Pathfinding",
+                    "tool": "bloodhound",
+                    "severity": "High"
+                },
+                {
+                    "id": "S011",
+                    "name": "Nginx/Lua RCE",
+                    "tool": "custom",
+                    "severity": "High"
+                },
+                {
+                    "id": "S012",
+                    "name": "Log Poisoning - RCE",
+                    "tool": "custom",
+                    "severity": "High"
+                },
+                {
+                    "id": "S013",
+                    "name": "Apache mod_proxy abuse",
+                    "tool": "custom",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "S014",
+                    "name": "FastCGI RCE Injection",
+                    "tool": "custom",
+                    "severity": "High"
+                },
+                {
+                    "id": "S015",
+                    "name": "AWS IAM Enumeration",
+                    "tool": "pacu",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "S016",
+                    "name": "Lambda Function Injection",
+                    "tool": "pacu",
+                    "severity": "High"
+                },
+                {
+                    "id": "S017",
+                    "name": "Modbus Protocol Fuzzing",
+                    "tool": "routersploit",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "S018",
+                    "name": "DNP3 Service Discovery",
+                    "tool": "nmap",
+                    "severity": "Low"
+                },
+                {
+                    "id": "S019",
+                    "name": "WPA2 Password Crack",
+                    "tool": "hashcat",
+                    "severity": "Medium"
+                },
+                {
+                    "id": "S020",
+                    "name": "GTFOBins Binary Abuse",
+                    "tool": "linpeas",
+                    "severity": "High"
+                }
+            ]
+        }
+    },
+    "total_techniques": 520,
+    "config": {
+        "parallel_limit": 50,
+        "timeout_per_technique": 300,
+        "ai_prioritization": true
+    }
+}

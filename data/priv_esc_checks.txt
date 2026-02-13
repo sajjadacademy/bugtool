@@ -1,0 +1,16 @@
+[Linux]
+id
+whoami
+sudo -l
+uname -a
+cat /etc/passwd
+cat /etc/shadow
+ps aux | grep root
+find / -perm -u=s -type f 2>/dev/null
+[Windows]
+whoami /all
+systeminfo
+net user
+net localgroup administrators
+tasklist
+ipconfig /all

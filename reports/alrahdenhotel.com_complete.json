@@ -1,0 +1,8 @@
+{
+    "hardware_final": {
+        "bus_status": "Connected",
+        "pinout": "TDI:Pin3, TDO:Pin5, TCK:Pin7, TMS:Pin9",
+        "dump_file": "router.bin.dump",
+        "chip_id": "STM32F407 (Simulated)"
+    }
+}

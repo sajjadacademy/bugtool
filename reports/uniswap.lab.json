@@ -1,0 +1,141 @@
+{
+    "blockchain_recon": {
+        "web3_detected": true,
+        "contracts": [
+            {
+                "address": "0x1234...abcd",
+                "name": "UniswapRouterV2",
+                "type": "Router"
+            },
+            {
+                "address": "0x5678...efgh",
+                "name": "MasterChef",
+                "type": "Staking"
+            }
+        ],
+        "transactions": [],
+        "exposed_rpc": [],
+        "provider": "Coinbase Wallet"
+    },
+    "contract_audit_0x1234...abcd": {
+        "vulnerabilities": [
+            {
+                "id": "SOL-2",
+                "name": "Integer Overflow",
+                "severity": "High"
+            },
+            {
+                "id": "SOL-5",
+                "name": "Block Timestamp Manipulation",
+                "severity": "Medium"
+            }
+        ],
+        "source_analysis": {},
+        "audit_score": 70
+    },
+    "contract_audit_0x5678...efgh": {
+        "vulnerabilities": [
+            {
+                "id": "SOL-2",
+                "name": "Integer Overflow",
+                "severity": "High"
+            },
+            {
+                "id": "SOL-5",
+                "name": "Block Timestamp Manipulation",
+                "severity": "Medium"
+            }
+        ],
+        "source_analysis": {},
+        "audit_score": 70
+    },
+    "defi_exploit_0x1234...abcd": {
+        "exploits_run": [
+            {
+                "type": "Integer Overflow Mint",
+                "profit": "719.75 ETH",
+                "steps": [
+                    "Trigger overflow condition",
+                    "Mint 1M Tokens",
+                    "Swap for ETH (Uniswap)"
+                ]
+            },
+            {
+                "type": "Liquidation Bot",
+                "profit": "2.51 ETH",
+                "tx_hash": "0xsimulated_liquidation_tx"
+            },
+            {
+                "type": "Integer Overflow Mint",
+                "profit": "560.32 ETH",
+                "steps": [
+                    "Trigger overflow condition",
+                    "Mint 1M Tokens",
+                    "Swap for ETH (Uniswap)"
+                ]
+            },
+            {
+                "type": "Liquidation Bot",
+                "profit": "4.27 ETH",
+                "tx_hash": "0xsimulated_liquidation_tx"
+            }
+        ],
+        "simulated_profit_eth": 722.258580368292
+    },
+    "defi_exploit_0x5678...efgh": {
+        "exploits_run": [
+            {
+                "type": "Integer Overflow Mint",
+                "profit": "719.75 ETH",
+                "steps": [
+                    "Trigger overflow condition",
+                    "Mint 1M Tokens",
+                    "Swap for ETH (Uniswap)"
+                ]
+            },
+            {
+                "type": "Liquidation Bot",
+                "profit": "2.51 ETH",
+                "tx_hash": "0xsimulated_liquidation_tx"
+            },
+            {
+                "type": "Integer Overflow Mint",
+                "profit": "560.32 ETH",
+                "steps": [
+                    "Trigger overflow condition",
+                    "Mint 1M Tokens",
+                    "Swap for ETH (Uniswap)"
+                ]
+            },
+            {
+                "type": "Liquidation Bot",
+                "profit": "4.27 ETH",
+                "tx_hash": "0xsimulated_liquidation_tx"
+            }
+        ],
+        "simulated_profit_eth": 1286.8418899687001
+    },
+    "mev_opportunities": {
+        "opportunities_found": [
+            {
+                "type": "Sandwich Attack",
+                "target_pair": "ETH-USDC",
+                "profit_potential": "0.2326 ETH",
+                "status": "Executable"
+            },
+            {
+                "type": "Oracle Manipulation",
+                "oracle": "Chainlink Feed (Mock)",
+                "vector": "Stale Price Update",
+                "severity": "High"
+            }
+        ],
+        "strategies_tested": [
+            "Front-Running",
+            "Back-Running",
+            "Sandwich Attack",
+            "Arbitrage",
+            "Liquidator"
+        ]
+    }
+}

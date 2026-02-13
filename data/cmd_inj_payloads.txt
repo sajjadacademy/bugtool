@@ -1,0 +1,20 @@
+|id
+;id
+&id
+&&id
+`id`
+$(id)
+|cat /etc/passwd
+;cat /etc/passwd
+&cat /etc/passwd
+&&cat /etc/passwd
+`cat /etc/passwd`
+$(cat /etc/passwd)
+|timeout 5
+;timeout 5
+&timeout 5
+&&timeout 5
+|ping -c 5 127.0.0.1
+;ping -c 5 127.0.0.1
+&ping -c 5 127.0.0.1
+&&ping -c 5 127.0.0.1

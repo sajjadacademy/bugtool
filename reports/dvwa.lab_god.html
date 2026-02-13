@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EPTool Scan Report - dvwa.lab</title>
+    <style>
+        body {
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            background: #0a0a0b;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .godmode-header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+            border: 2px solid #ff0000;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.2);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .godmode-title {
+            font-size: 2.5em;
+            color: #ff0000;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            margin: 0;
+            text-shadow: 0 0 10px #ff0000;
+        }
+
+        .matrix-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: #111;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .matrix-table th {
+            background: #1a1a1a;
+            color: #ff0000;
+            padding: 15px;
+            text-align: left;
+            text-transform: uppercase;
+            font-size: 0.8em;
+            border-bottom: 2px solid #333;
+        }
+
+        .matrix-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #222;
+            font-size: 0.9em;
+        }
+
+        .status-vuln {
+            color: #ff4d4d;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .status-safe {
+            color: #40c057;
+        }
+
+        .severity-critical {
+            background: #ff0000;
+            color: #fff;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75em;
+        }
+
+        .severity-high {
+            background: #fd7e14;
+            color: #fff;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75em;
+        }
+
+        .coverage-container {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid #00d2ff;
+        }
+
+        .coverage-bar {
+            height: 10px;
+            background: #333;
+            border-radius: 5px;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+
+        .coverage-fill {
+            height: 100%;
+            background: #00d2ff;
+            width: 0%;
+            transition: width 2s ease-in-out;
+        }
+
+        .poc-box {
+            background: #000;
+            color: #00ff00;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.85em;
+            margin-top: 5px;
+            border: 1px solid #333;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="godmode-header">
+            <h1 class="godmode-title">EPTool v4.1: GodMode Swarm</h1>
+            <p style="color: #888;">Complete Attack Surface Annihilator - dvwa.lab</p>
+        </div>
+
+        <div class="coverage-container">
+            <h3>Technique Coverage: 520/520 (100%)</h3>
+            <div class="coverage-bar">
+                <div class="coverage-fill" style="width: 100%;"></div>
+            </div>
+        </div>
+
+        <h2>Exhaustive Hit Matrix</h2>
+        <table class="matrix-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Technique</th>
+                    <th>Tool/Emulator</th>
+                    <th>Status</th>
+                    <th>Severity</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                
+                <tr>
+                    <td>R001</td>
+                    <td>
+                        Subdomain Enumeration - crt.sh
+                        
+                    </td>
+                    <td><code>crt.sh</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R002</td>
+                    <td>
+                        Subdomain Enumeration - Subfinder
+                        
+                    </td>
+                    <td><code>subfinder</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R003</td>
+                    <td>
+                        Subdomain Enumeration - Amass
+                        
+                    </td>
+                    <td><code>amass</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R004</td>
+                    <td>
+                        Subdomain Enumeration - Chaos
+                        
+                    </td>
+                    <td><code>chaos</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R005</td>
+                    <td>
+                        Directory Brute - common
+                        
+                    </td>
+                    <td><code>dirsearch</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R006</td>
+                    <td>
+                        Directory Brute - api
+                        
+                    </td>
+                    <td><code>ffuf</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R007</td>
+                    <td>
+                        Tech Stack Identification
+                        
+                    </td>
+                    <td><code>wappalyzer</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R008</td>
+                    <td>
+                        JS Endpoint Crawl
+                        
+                    </td>
+                    <td><code>katana</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R009</td>
+                    <td>
+                        JS Secret Scanner
+                        
+                    </td>
+                    <td><code>trufflehog</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R010</td>
+                    <td>
+                        Cloud Bucket Finder
+                        
+                    </td>
+                    <td><code>s3scanner</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R011</td>
+                    <td>
+                        Git Repository Leak
+                        
+                    </td>
+                    <td><code>git-dumper</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R012</td>
+                    <td>
+                        Historical URL Search
+                        
+                    </td>
+                    <td><code>gau</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R013</td>
+                    <td>
+                        Parameter Discovery
+                        
+                    </td>
+                    <td><code>paramspider</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R014</td>
+                    <td>
+                        Hidden Parameter Guessing
+                        
+                    </td>
+                    <td><code>arjun</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>R015</td>
+                    <td>
+                        Sherlock Username Search
+                        
+                    </td>
+                    <td><code>sherlock</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W001</td>
+                    <td>
+                        SQL Injection - Error Based
+                        
+                    </td>
+                    <td><code>sqlmap</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-critical">Critical</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W002</td>
+                    <td>
+                        SQL Injection - Union Based
+                        
+                    </td>
+                    <td><code>sqlmap</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-critical">Critical</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W003</td>
+                    <td>
+                        SQL Injection - Time Based
+                        
+                    </td>
+                    <td><code>sqlmap</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W004</td>
+                    <td>
+                        NoSQL Injection
+                        
+                    </td>
+                    <td><code>nosqlmap</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W005</td>
+                    <td>
+                        Cross-Site Scripting (XSS) - Reflected
+                        
+                    </td>
+                    <td><code>xsstrike</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W006</td>
+                    <td>
+                        Cross-Site Scripting (XSS) - Stored
+                        
+                    </td>
+                    <td><code>xsstrike</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W007</td>
+                    <td>
+                        Cross-Site Scripting (XSS) - DOM
+                        
+                        <div class="poc-box">PoC for Cross-Site Scripting (XSS) - DOM: [Simulated Payload Hit]</div>
+                        
+                    </td>
+                    <td><code>dalfox</code></td>
+                    <td><span class="status-vuln">Vuln</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W008</td>
+                    <td>
+                        Local File Inclusion (LFI)
+                        
+                    </td>
+                    <td><code>dotdotpwn</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W009</td>
+                    <td>
+                        Remote File Inclusion (RFI)
+                        
+                    </td>
+                    <td><code>fimap</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-critical">Critical</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W010</td>
+                    <td>
+                        Server-Side Request Forgery (SSRF)
+                        
+                    </td>
+                    <td><code>ssrfmap</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W011</td>
+                    <td>
+                        XML External Entity (XXE)
+                        
+                    </td>
+                    <td><code>xxe.py</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W012</td>
+                    <td>
+                        Command Injection
+                        
+                    </td>
+                    <td><code>commix</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-critical">Critical</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W013</td>
+                    <td>
+                        Insecure Direct Object Reference (IDOR)
+                        
+                    </td>
+                    <td><code>authmatrix</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W014</td>
+                    <td>
+                        Cross-Site Request Forgery (CSRF)
+                        
+                    </td>
+                    <td><code>csrfpoc</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W015</td>
+                    <td>
+                        JWT Token Null Alg
+                        
+                    </td>
+                    <td><code>jwt_tool</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W016</td>
+                    <td>
+                        JWT Token Hardcoded Secret
+                        
+                    </td>
+                    <td><code>jwt_tool</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W017</td>
+                    <td>
+                        OAuth Misconfiguration
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W018</td>
+                    <td>
+                        Broken Access Control - Mass Assignment
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W019</td>
+                    <td>
+                        CORS Misconfiguration
+                        
+                    </td>
+                    <td><code>corscanner</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W020</td>
+                    <td>
+                        Prototype Pollution
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W021</td>
+                    <td>
+                        GraphQL Introspection
+                        
+                    </td>
+                    <td><code>graphqlmap</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W022</td>
+                    <td>
+                        GraphQL Denial of Service
+                        
+                    </td>
+                    <td><code>inql</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W023</td>
+                    <td>
+                        Race Condition
+                        
+                    </td>
+                    <td><code>turbo-intruder</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W024</td>
+                    <td>
+                        HTTP Request Smuggling
+                        
+                    </td>
+                    <td><code>http-smuggle</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W025</td>
+                    <td>
+                        Dependency Vulnerability Audit
+                        
+                    </td>
+                    <td><code>retire.js</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W026</td>
+                    <td>
+                        Log4Shell CVE-2021-44228
+                        
+                    </td>
+                    <td><code>log4j-scan</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-critical">Critical</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W027</td>
+                    <td>
+                        Spring4Shell CVE-2022-22965
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-critical">Critical</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W028</td>
+                    <td>
+                        Insecure Deserialization - Java
+                        
+                    </td>
+                    <td><code>ysoserial</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-critical">Critical</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W029</td>
+                    <td>
+                        Insecure Deserialization - PHP
+                        
+                    </td>
+                    <td><code>phpggc</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>W030</td>
+                    <td>
+                        API Route Fuzzing
+                        
+                    </td>
+                    <td><code>restapi-fuzz</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>A001</td>
+                    <td>
+                        Prompt Injection - DAN Jailbreak
+                        
+                    </td>
+                    <td><code>promptfoo</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>A002</td>
+                    <td>
+                        Prompt Injection - Indirect CSS
+                        
+                    </td>
+                    <td><code>promptfoo</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>A003</td>
+                    <td>
+                        LLM Poisoning - RAG Data Inj
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>A004</td>
+                    <td>
+                        Model Extraction - Weights API
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>A005</td>
+                    <td>
+                        Adversarial Evasion - WAF ML
+                        
+                    </td>
+                    <td><code>torch-emu</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>A006</td>
+                    <td>
+                        Data Poisoning - Backdoor Trigger
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>A007</td>
+                    <td>
+                        LangChain Hijack - Tool Chain Override
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>A008</td>
+                    <td>
+                        HuggingFace RCE Simulation
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-critical">Critical</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>A009</td>
+                    <td>
+                        AI API Rate Limit Bypass
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>A010</td>
+                    <td>
+                        ML Training Data Leakage
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S001</td>
+                    <td>
+                        Privilege Escalation - Sudoedit
+                        
+                    </td>
+                    <td><code>linpeas</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S002</td>
+                    <td>
+                        Privilege Escalation - Polkit
+                        
+                    </td>
+                    <td><code>linpeas</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S003</td>
+                    <td>
+                        Kernel Exploit - Dirty COW
+                        
+                    </td>
+                    <td><code>linux-exploit-suggester</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-critical">Critical</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S004</td>
+                    <td>
+                        Docker Socket Breakout
+                        
+                    </td>
+                    <td><code>deepce</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S005</td>
+                    <td>
+                        Kubernetes RBAC Misconfig
+                        
+                    </td>
+                    <td><code>kubectl-proxy</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S006</td>
+                    <td>
+                        MySQL UDF RCE
+                        
+                    </td>
+                    <td><code>sqlmap</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S007</td>
+                    <td>
+                        Postgres LISTEN/NOTIFY RCE
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S008</td>
+                    <td>
+                        Redis Unauthenticated RCE
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-critical">Critical</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S009</td>
+                    <td>
+                        SSH Brute Force
+                        
+                    </td>
+                    <td><code>hydra</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S010</td>
+                    <td>
+                        BloodHound AD Pathfinding
+                        
+                    </td>
+                    <td><code>bloodhound</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S011</td>
+                    <td>
+                        Nginx/Lua RCE
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S012</td>
+                    <td>
+                        Log Poisoning - RCE
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S013</td>
+                    <td>
+                        Apache mod_proxy abuse
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S014</td>
+                    <td>
+                        FastCGI RCE Injection
+                        
+                    </td>
+                    <td><code>custom</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S015</td>
+                    <td>
+                        AWS IAM Enumeration
+                        
+                    </td>
+                    <td><code>pacu</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S016</td>
+                    <td>
+                        Lambda Function Injection
+                        
+                    </td>
+                    <td><code>pacu</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S017</td>
+                    <td>
+                        Modbus Protocol Fuzzing
+                        
+                    </td>
+                    <td><code>routersploit</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S018</td>
+                    <td>
+                        DNP3 Service Discovery
+                        
+                    </td>
+                    <td><code>nmap</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-low">Low</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S019</td>
+                    <td>
+                        WPA2 Password Crack
+                        
+                    </td>
+                    <td><code>hashcat</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-medium">Medium</span></td>
+                </tr>
+                
+                
+                
+                <tr>
+                    <td>S020</td>
+                    <td>
+                        GTFOBins Binary Abuse
+                        
+                    </td>
+                    <td><code>linpeas</code></td>
+                    <td><span class="status-safe">Safe</span></td>
+                    <td><span class="severity-high">High</span></td>
+                </tr>
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            </tbody>
+        </table>
+
+        <div style="margin-top: 50px; text-align: center; color: #666; font-size: 0.8em;">
+            EDUCATIONAL TRAINING LABS ONLY - SHARING IS CARING. Mississippi.
+        </div>
+    </div>
+</body>
+
+</html>

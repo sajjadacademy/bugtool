@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EPTool Scan Report - iot.router.lab</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        h1 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #555;
+            margin-top: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        .disclaimer {
+            background-color: #ffeeba;
+            color: #856404;
+            padding: 10px;
+            border: 1px solid #ffeeba;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 3px 7px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            color: white;
+            background-color: #007bff;
+        }
+
+        .narrative-item {
+            border-left: 3px solid #007bff;
+            padding-left: 15px;
+            margin-bottom: 10px;
+        }
+
+        .command-box {
+            background-color: #2b2b2b;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            margin-bottom: 15px;
+        }
+
+        .command-label {
+            font-weight: bold;
+            color: #66d9ef;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .status-success {
+            color: #2ecc71;
+        }
+
+        .status-other {
+            color: #3498db;
+        }
+
+        .float-right {
+            float: right;
+        }
+
+        .mutation-bar {
+            width: 15%;
+            background: #00d2ff;
+            transition: height 0.5s ease;
+        }
+
+        .persist-icon-box {
+            text-align: center;
+            padding: 5px;
+            background: #222;
+            border-radius: 3px;
+            border: 1px solid #333;
+        }
+
+        .persist-active {
+            border: 1px solid #ff00ff;
+        }
+
+        .godmode-box {
+            background: #000;
+            padding: 25px;
+            border: 4px double #ff0000;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 0 20px #ff0000;
+        }
+
+        .godmode-title {
+            color: #ff0000;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin-bottom: 20px;
+        }
+
+        .godmode-stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+            background: #111;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .godmode-card {
+            background: #050505;
+            border: 1px solid #ff0000;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .godmode-header {
+            color: #ff0000;
+            border-bottom: 1px solid #ff0000;
+            margin-top: 0;
+            padding-bottom: 5px;
+        }
+
+        .godmode-enterprise {
+            margin-top: 20px;
+            background: #111;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #f1c40f;
+        }
+
+        .god-badge {
+            color: #fff;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.72em;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="disclaimer">
+            <strong>DISCLAIMER:</strong> This report is for EDUCATIONAL and AUTHORIZED use only.
+        </div>
+        <h1>EPTool Scan Report - iot.router.lab</h1>
+        <p><strong>Target:</strong> iot.router.lab</p>
+        <p><strong>Date:</strong> 2026-02-10 03:38:08</p>
+
+        
+
+        
+
+        
+
+        
+        <div class="section">
+            <h2>Blockchain Recon</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>web3_detected</td>
+                        <td>
+                            
+                            False
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>contracts</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>{'address': '0x1234...abcd', 'name': 'UniswapRouterV2', 'type': 'Router'}</li>
+                                
+                                <li>{'address': '0x5678...efgh', 'name': 'MasterChef', 'type': 'Staking'}</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>transactions</td>
+                        <td>
+                            
+                            <ul>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>exposed_rpc</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>http://node-5.simulation.lab:8545</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Contract Audit 0x1234...abcd</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>vulnerabilities</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>{'id': 'SOL-1', 'name': 'Reentrancy', 'severity': 'Critical'}</li>
+                                
+                                <li>{'id': 'SOL-2', 'name': 'Integer Overflow', 'severity': 'High'}</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>source_analysis</td>
+                        <td>
+                            
+                            <ul>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>audit_score</td>
+                        <td>
+                            
+                            70
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Contract Audit 0x5678...efgh</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>vulnerabilities</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>{'id': 'SOL-1', 'name': 'Reentrancy', 'severity': 'Critical'}</li>
+                                
+                                <li>{'id': 'SOL-2', 'name': 'Integer Overflow', 'severity': 'High'}</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>source_analysis</td>
+                        <td>
+                            
+                            <ul>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>audit_score</td>
+                        <td>
+                            
+                            70
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Defi Exploit 0x1234...abcd</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>exploits_run</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>{'type': 'Flashloan Reentrancy', 'profit': '326.54 ETH', 'steps': ['Borrow 1000 ETH (Aave)', 'Call vulnerable function', 'Re-enter via fallback', 'Drain funds', 'Repay loan']}</li>
+                                
+                                <li>{'type': 'Liquidation Bot', 'profit': '3.64 ETH', 'tx_hash': '0xsimulated_liquidation_tx'}</li>
+                                
+                                <li>{'type': 'Flashloan Reentrancy', 'profit': '485.18 ETH', 'steps': ['Borrow 1000 ETH (Aave)', 'Call vulnerable function', 'Re-enter via fallback', 'Drain funds', 'Repay loan']}</li>
+                                
+                                <li>{'type': 'Liquidation Bot', 'profit': '2.06 ETH', 'tx_hash': '0xsimulated_liquidation_tx'}</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>simulated_profit_eth</td>
+                        <td>
+                            
+                            330.1797158780708
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Defi Exploit 0x5678...efgh</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>exploits_run</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>{'type': 'Flashloan Reentrancy', 'profit': '326.54 ETH', 'steps': ['Borrow 1000 ETH (Aave)', 'Call vulnerable function', 'Re-enter via fallback', 'Drain funds', 'Repay loan']}</li>
+                                
+                                <li>{'type': 'Liquidation Bot', 'profit': '3.64 ETH', 'tx_hash': '0xsimulated_liquidation_tx'}</li>
+                                
+                                <li>{'type': 'Flashloan Reentrancy', 'profit': '485.18 ETH', 'steps': ['Borrow 1000 ETH (Aave)', 'Call vulnerable function', 'Re-enter via fallback', 'Drain funds', 'Repay loan']}</li>
+                                
+                                <li>{'type': 'Liquidation Bot', 'profit': '2.06 ETH', 'tx_hash': '0xsimulated_liquidation_tx'}</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>simulated_profit_eth</td>
+                        <td>
+                            
+                            817.4148152473081
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Wallet Crack Results</h2>
+
+            
+            
+            <ul>
+                
+                <li>{'seed': 'absent absurd abstract abandon absurd accident abandon absurd accident absurd abandon access', 'address': '0x72501222...', 'balance': '6.2703 ETH', 'status': 'COMPROMISED'}</li>
+                
+            </ul>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Mev Opportunities</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>opportunities_found</td>
+                        <td>
+                            
+                            <ul>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>strategies_tested</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>Front-Running</li>
+                                
+                                <li>Back-Running</li>
+                                
+                                <li>Sandwich Attack</li>
+                                
+                                <li>Arbitrage</li>
+                                
+                                <li>Liquidator</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Apt Ttps</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>group</td>
+                        <td>
+                            
+                            APT41
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>ttps_executed</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>{'tactic': 'TA0001', 'technique_id': 'T1566', 'name': 'Phishing', 'status': 'Success', 'timestamp': '2026-02-10 03:37:41'}</li>
+                                
+                                <li>{'tactic': 'TA0002', 'technique_id': 'T1203', 'name': 'Exploitation for Client Execution', 'status': 'Success', 'timestamp': '2026-02-10 03:37:42'}</li>
+                                
+                                <li>{'tactic': 'TA0003', 'technique_id': 'T1547', 'name': 'Boot or Logon Autostart Execution', 'status': 'Success', 'timestamp': '2026-02-10 03:37:42'}</li>
+                                
+                                <li>{'tactic': 'TA0004', 'technique_id': 'T1068', 'name': 'Exploitation for Privilege Escalation', 'status': 'Success', 'timestamp': '2026-02-10 03:37:43'}</li>
+                                
+                                <li>{'tactic': 'TA0005', 'technique_id': 'T1027', 'name': 'Obfuscated Files or Information', 'status': 'Success', 'timestamp': '2026-02-10 03:37:43'}</li>
+                                
+                                <li>{'tactic': 'TA0006', 'technique_id': 'T1555', 'name': 'Credentials from Password Stores', 'status': 'Success', 'timestamp': '2026-02-10 03:37:44'}</li>
+                                
+                                <li>{'tactic': 'TA0007', 'technique_id': 'T1046', 'name': 'Network Service Scanning', 'status': 'Success', 'timestamp': '2026-02-10 03:37:44'}</li>
+                                
+                                <li>{'tactic': 'TA0008', 'technique_id': 'T1021', 'name': 'Remote Services', 'status': 'Success', 'timestamp': '2026-02-10 03:37:45'}</li>
+                                
+                                <li>{'tactic': 'TA0009', 'technique_id': 'T1114', 'name': 'Email Collection', 'status': 'Success', 'timestamp': '2026-02-10 03:37:45'}</li>
+                                
+                                <li>{'tactic': 'TA0010', 'technique_id': 'T1567', 'name': 'Exfiltration Over Web Service', 'status': 'Success', 'timestamp': '2026-02-10 03:37:46'}</li>
+                                
+                                <li>{'tactic': 'TA0011', 'technique_id': 'T1486', 'name': 'Data Encrypted for Impact', 'status': 'Success', 'timestamp': '2026-02-10 03:37:46'}</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>coverage</td>
+                        <td>
+                            
+                            100.0%
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Forensic Evasion</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>evasion_actions</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>Environment check: PASSED (No Sandbox Detected)</li>
+                                
+                                <li>Timestomp: SUCCESS (Access/Modify times reset to kernel32.dll)</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>stealth_rating</td>
+                        <td>
+                            
+                            97
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Global C2</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>active_c2</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>{'protocol': 'TOR', 'address': 'qwerty49495.onion', 'status': 'Online'}</li>
+                                
+                                <li>{'protocol': 'I2P', 'address': 'secure244.i2p', 'status': 'Online'}</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>resilience</td>
+                        <td>
+                            
+                            95
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Hardware Reverse</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>bus_status</td>
+                        <td>
+                            
+                            Connected
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>pinout</td>
+                        <td>
+                            
+                            TDI:Pin3, TDO:Pin5, TCK:Pin7, TMS:Pin9
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>dump_file</td>
+                        <td>
+                            
+                            router.bin.dump
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>chip_id</td>
+                        <td>
+                            
+                            STM32F407 (Simulated)
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Firmware Analysis</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>status</td>
+                        <td>
+                            
+                            Success
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>extracted_count</td>
+                        <td>
+                            
+                            3
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>vulnerabilities</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>{'file': '/usr/sbin/telnetd', 'vuln': 'Heap Overflow', 'severity': 'Critical'}</li>
+                                
+                                <li>{'file': '/etc/shadow', 'vuln': 'Hardcoded Creds', 'details': 'admin:supersecret123'}</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Uefi Rootkit</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>status</td>
+                        <td>
+                            
+                            Deployed
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>implants</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>NetDriver_213.efi</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>stealth</td>
+                        <td>
+                            
+                            High (Ring -2)
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+        <div class="section">
+            <h2>Fiveg Sdr</h2>
+
+            
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>status</td>
+                        <td>
+                            
+                            Running
+                            
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>findings</td>
+                        <td>
+                            
+                            <ul>
+                                
+                                <li>SDR Driver Loaded (Simulated)</li>
+                                
+                                <li>NAS Security Mode Command Reject (DoS Amplification)</li>
+                                
+                                <li>IMSI Capture: 43 devices</li>
+                                
+                            </ul>
+                            
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            
+        </div>
+        
+
+        <div class="footer">
+            Generated by EPTool - Educational Penetration Testing Tool
+        </div>
+    </div>
+</body>
+
+</html>

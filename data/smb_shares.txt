@@ -1,0 +1,16 @@
+C$
+ADMIN$
+IPC$
+Users
+Shared
+Backup
+Backups
+Accounting
+HR
+Finance
+IT
+Software
+Logs
+Profiles
+NETLOGON
+SYSVOL

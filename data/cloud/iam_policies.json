@@ -1,0 +1,32 @@
+[
+    {
+        "PolicyName": "AdministratorAccess",
+        "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Action": "*",
+                    "Resource": "*"
+                }
+            ]
+        },
+        "Risk": "Critical",
+        "Reason": "Wildcard access to all resources."
+    },
+    {
+        "PolicyName": "S3FullAccess",
+        "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Action": "s3:*",
+                    "Resource": "*"
+                }
+            ]
+        },
+        "Risk": "High",
+        "Reason": "Wildcard access to all S3 actions."
+    }
+]

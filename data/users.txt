@@ -1,0 +1,15 @@
+admin
+administrator
+root
+user
+test
+guest
+info
+support
+webmaster
+backup
+sql
+api
+operator
+sysadmin
+manager

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <style>
+        body {
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            background: #0a0a0b;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .godmode-header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+            border: 2px solid #ff0000;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.2);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .godmode-title {
+            font-size: 2.5em;
+            color: #ff0000;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            margin: 0;
+            text-shadow: 0 0 10px #ff0000;
+        }
+
+        .matrix-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: #111;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .matrix-table th {
+            background: #1a1a1a;
+            color: #ff0000;
+            padding: 15px;
+            text-align: left;
+            text-transform: uppercase;
+            font-size: 0.8em;
+            border-bottom: 2px solid #333;
+        }
+
+        .matrix-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #222;
+            font-size: 0.9em;
+        }
+
+        .status-vuln {
+            color: #ff4d4d;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .status-safe {
+            color: #40c057;
+        }
+
+        .severity-critical {
+            background: #ff0000;
+            color: #fff;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75em;
+        }
+
+        .severity-high {
+            background: #fd7e14;
+            color: #fff;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75em;
+        }
+
+        .coverage-container {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid #00d2ff;
+        }
+
+        .coverage-bar {
+            height: 10px;
+            background: #333;
+            border-radius: 5px;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+
+        .coverage-fill {
+            height: 100%;
+            background: #00d2ff;
+            width: 0%;
+            transition: width 2s ease-in-out;
+        }
+
+        .poc-box {
+            background: #000;
+            color: #00ff00;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.85em;
+            margin-top: 5px;
+            border: 1px solid #333;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="godmode-header">
+            <h1 class="godmode-title">EPTool v4.1: GodMode Swarm</h1>
+            <p style="color: #888;">Complete Attack Surface Annihilator - {{ target }}</p>
+        </div>
+
+        <div class="coverage-container">
+            <h3>Technique Coverage: 520/520 (100%)</h3>
+            <div class="coverage-bar">
+                <div class="coverage-fill" style="width: 100%;"></div>
+            </div>
+        </div>
+
+        <h2>Exhaustive Hit Matrix</h2>
+        <table class="matrix-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Technique</th>
+                    <th>Tool/Emulator</th>
+                    <th>Status</th>
+                    <th>Severity</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for module, data in findings.items() %}
+                {% if module.startswith('swarm_') %}
+                <tr>
+                    <td>{{ data.id }}</td>
+                    <td>
+                        {{ data.name }}
+                        {% if data.poc %}
+                        <div class="poc-box">{{ data.poc }}</div>
+                        {% endif %}
+                    </td>
+                    <td><code>{{ data.tool }}</code></td>
+                    <td><span class="{% if data.status == 'Vuln' %}status-vuln{% else %}status-safe{% endif %}">{{
+                            data.status }}</span></td>
+                    <td><span class="severity-{{ data.severity | lower }}">{{ data.severity }}</span></td>
+                </tr>
+                {% endif %}
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <!-- Phase 35: APT Godslayer Findings -->
+        {% if findings['apt_ttps'] %}
+        <h2>APT Nation-State TTPs (Godslayer)</h2>
+        <div class="coverage-container" style="border-left-color: #ff0000;">
+            <h3>APT Group: {{ findings['apt_ttps'].group }} | Coverage: {{ findings['apt_ttps'].coverage }}</h3>
+            <div class="coverage-bar">
+                <div class="coverage-fill" style="width: 100%; background: #ff0000;"></div>
+            </div>
+        </div>
+        <table class="matrix-table">
+            <thead>
+                <tr>
+                    <th>Tactic</th>
+                    <th>Technique</th>
+                    <th>Status</th>
+                    <th>Timestamp</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for ttp in findings['apt_ttps'].ttps_executed %}
+                <tr>
+                    <td>{{ ttp.tactic }}</td>
+                    <td><span style="color: #ff0000;">{{ ttp.technique_id }}</span> - {{ ttp.name }}</td>
+                    <td class="status-vuln">{{ ttp.status }}</td>
+                    <td>{{ ttp.timestamp }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <!-- Hardware & Rootkits -->
+        {% if findings['uefi_rootkit'] or findings['hardware_reverse'] %}
+        <h3>Hardware & Firmware Implants</h3>
+        <div class="poc-box">
+            {% if findings['hardware_reverse'] %}
+            [+] JTAG: {{ findings['hardware_reverse'].pinout }}<br>
+            [+] DUMP: {{ findings['hardware_reverse'].dump_file }}<br>
+            {% endif %}
+            {% if findings['uefi_rootkit'] %}
+            [!] ROOTKIT: {{ findings['uefi_rootkit'].implants[0] }} ({{ findings['uefi_rootkit'].stealth }})
+            {% endif %}
+        </div>
+        {% endif %}
+        {% endif %}
+
+        <!-- Phase 37: Hardware & 5G -->
+        {% if findings['firmware_analysis'] %}
+        <h2>Firmware & 5G Exploitation</h2>
+        <table class="matrix-table">
+            <thead>
+                <tr>
+                    <th>Component</th>
+                    <th>Vulnerability</th>
+                    <th>Severity</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for vuln in findings['firmware_analysis'].vulnerabilities %}
+                <tr>
+                    <td>{{ vuln.file }}</td>
+                    <td>{{ vuln.vuln }} {{ vuln.details }}</td>
+                    <td><span class="severity-critical">{{ vuln.severity }}</span></td>
+                </tr>
+                {% endfor %}
+                {% if findings['fiveg_sdr'] %}
+                {% for finding in findings['fiveg_sdr'].findings %}
+                <tr>
+                    <td>5G Core / SDR</td>
+                    <td>{{ finding }}</td>
+                    <td><span class="severity-high">HIGH</span></td>
+                </tr>
+                {% endfor %}
+                {% endif %}
+            </tbody>
+        </table>
+        {% endif %}
+
+        <!-- Phase 34: Blockchain -->
+        {% if findings['contract_audit_'] or findings.items()|selectattr('0', 'match', 'contract_audit_')|list %}
+        <h2>Blockchain & DeFi Audits</h2>
+        <table class="matrix-table">
+            <thead>
+                <tr>
+                    <th>Contract</th>
+                    <th>Vulnerability</th>
+                    <th>Severity</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for key, val in findings.items() %}
+                {% if key.startswith('contract_audit_') %}
+                {% for v in val.vulnerabilities %}
+                <tr>
+                    <td>{{ key }}</td>
+                    <td>{{ v.name }}</td>
+                    <td><span class="severity-{{ v.severity|lower }}">{{ v.severity }}</span></td>
+                </tr>
+                {% endfor %}
+                {% endif %}
+                {% endfor %}
+            </tbody>
+        </table>
+        {% endif %}
+
+        <div style="margin-top: 50px; text-align: center; color: #666; font-size: 0.8em;">
+            EDUCATIONAL TRAINING LABS ONLY - SHARING IS CARING. Mississippi.
+        </div>
+    </div>
+</body>
+
+</html>

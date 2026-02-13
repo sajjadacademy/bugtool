@@ -1,0 +1,9 @@
+{
+    "subdomain_enumeration": [],
+    "directory_bruteforce": [
+        {
+            "url": "http://scanme.nmap.org/images",
+            "status": 301
+        }
+    ]
+}

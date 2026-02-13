@@ -1,0 +1,16 @@
+[Linux]
+arp -a
+ip neighbor
+ping -c 1 192.168.1.1
+cat /etc/hosts
+cat /etc/resolv.conf
+netstat -antp
+ss -antp
+lsof -i
+[Windows]
+arp -a
+route print
+ipconfig /all
+netstat -ano
+net view
+dsquery computer

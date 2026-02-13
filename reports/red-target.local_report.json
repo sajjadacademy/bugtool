@@ -1,0 +1,81 @@
+{
+    "redteam_campaign": {
+        "campaign_name": "RED-DEMO-1",
+        "status": "Completed",
+        "progress": "7.1%",
+        "opsec_score": {
+            "score": 100,
+            "penalties": []
+        },
+        "beacons": [
+            {
+                "id": "B-1",
+                "host": "LAB-WS-01",
+                "ip": "192.168.1.50",
+                "last_checkin": "Mon Feb  9 19:08:46 2026",
+                "status": "Alive",
+                "stage": "Initial Access"
+            },
+            {
+                "id": "B-2",
+                "host": "LAB-SRV-02",
+                "ip": "192.168.1.10",
+                "last_checkin": "Mon Feb  9 19:08:46 2026",
+                "status": "Alive",
+                "stage": "PrivEsc/Lateral"
+            }
+        ],
+        "attck_matrix": {
+            "Reconnaissance": [
+                "T1595",
+                "T1592"
+            ],
+            "Initial Access": [
+                "T1190",
+                "T1566"
+            ],
+            "Execution": [
+                "T1059",
+                "T1203"
+            ],
+            "Persistence": [
+                "T1547",
+                "T1053"
+            ],
+            "Privilege Escalation": [
+                "T1068",
+                "T1548"
+            ],
+            "Defense Evasion": [
+                "T1562",
+                "T1027"
+            ],
+            "Lateral Movement": [
+                "T1021",
+                "T1550"
+            ]
+        },
+        "timeline": [
+            {
+                "time": "T+00h",
+                "event": "Recon completed",
+                "status": "Success"
+            },
+            {
+                "time": "T+02h",
+                "event": "Initial Access (Phase 5) achieved",
+                "status": "Success"
+            },
+            {
+                "time": "T+05h",
+                "event": "EDR Bypass (Phase 13) confirmed",
+                "status": "Success"
+            },
+            {
+                "time": "T+08h",
+                "event": "C2 Established (Phase 14)",
+                "status": "Alive"
+            }
+        ]
+    }
+}

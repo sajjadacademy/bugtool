@@ -1,0 +1,210 @@
+{
+    "blockchain_recon": {
+        "web3_detected": true,
+        "contracts": [
+            {
+                "address": "0x1234...abcd",
+                "name": "UniswapRouterV2",
+                "type": "Router"
+            },
+            {
+                "address": "0x5678...efgh",
+                "name": "MasterChef",
+                "type": "Staking"
+            }
+        ],
+        "transactions": [],
+        "exposed_rpc": [],
+        "provider": "Coinbase Wallet"
+    },
+    "contract_audit_0x1234...abcd": {
+        "vulnerabilities": [
+            {
+                "id": "SOL-5",
+                "name": "Block Timestamp Manipulation",
+                "severity": "Medium"
+            }
+        ],
+        "source_analysis": {},
+        "audit_score": 85
+    },
+    "contract_audit_0x5678...efgh": {
+        "vulnerabilities": [
+            {
+                "id": "SOL-5",
+                "name": "Block Timestamp Manipulation",
+                "severity": "Medium"
+            }
+        ],
+        "source_analysis": {},
+        "audit_score": 85
+    },
+    "defi_exploit_0x1234...abcd": {
+        "exploits_run": [],
+        "simulated_profit_eth": 0
+    },
+    "defi_exploit_0x5678...efgh": {
+        "exploits_run": [],
+        "simulated_profit_eth": 0
+    },
+    "wallet_crack_results": [
+        {
+            "seed": "abstract absorb absurd access abandon accident access able above about absent ability",
+            "address": "0x49651207...",
+            "balance": "8.7221 ETH",
+            "status": "COMPROMISED"
+        },
+        {
+            "seed": "ability ability abandon above abuse above absorb absorb absent accident abuse abstract",
+            "address": "0x47870836...",
+            "balance": "1.1983 ETH",
+            "status": "COMPROMISED"
+        }
+    ],
+    "mev_opportunities": {
+        "opportunities_found": [
+            {
+                "type": "Sandwich Attack",
+                "target_pair": "ETH-USDC",
+                "profit_potential": "1.6975 ETH",
+                "status": "Executable"
+            }
+        ],
+        "strategies_tested": [
+            "Front-Running",
+            "Back-Running",
+            "Sandwich Attack",
+            "Arbitrage",
+            "Liquidator"
+        ]
+    },
+    "apt_ttps": {
+        "group": "APT41",
+        "ttps_executed": [
+            {
+                "tactic": "TA0001",
+                "technique_id": "T1190",
+                "name": "Exploit Public-Facing App",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:15"
+            },
+            {
+                "tactic": "TA0002",
+                "technique_id": "T1059",
+                "name": "Command/Scripting Interpreter",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:16"
+            },
+            {
+                "tactic": "TA0003",
+                "technique_id": "T1547",
+                "name": "Boot or Logon Autostart Execution",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:16"
+            },
+            {
+                "tactic": "TA0004",
+                "technique_id": "T1548",
+                "name": "Abuse Elevation Control Mechanism",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:17"
+            },
+            {
+                "tactic": "TA0005",
+                "technique_id": "T1027",
+                "name": "Obfuscated Files or Information",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:17"
+            },
+            {
+                "tactic": "TA0006",
+                "technique_id": "T1003",
+                "name": "OS Credential Dumping",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:18"
+            },
+            {
+                "tactic": "TA0007",
+                "technique_id": "T1046",
+                "name": "Network Service Scanning",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:18"
+            },
+            {
+                "tactic": "TA0008",
+                "technique_id": "T1021",
+                "name": "Remote Services",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:19"
+            },
+            {
+                "tactic": "TA0009",
+                "technique_id": "T1114",
+                "name": "Email Collection",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:19"
+            },
+            {
+                "tactic": "TA0010",
+                "technique_id": "T1567",
+                "name": "Exfiltration Over Web Service",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:20"
+            },
+            {
+                "tactic": "TA0011",
+                "technique_id": "T1486",
+                "name": "Data Encrypted for Impact",
+                "status": "Success",
+                "timestamp": "2026-02-10 03:32:20"
+            }
+        ],
+        "coverage": "100.0%"
+    },
+    "malware_forge": {
+        "payloads": [
+            {
+                "name": "update_9910.exe",
+                "type": "Rust Dropper",
+                "shellcode": "Donut (Simulated)",
+                "hash": "e3b0c442...8718",
+                "format": "PE",
+                "obfuscation": "Polymorphic Packing"
+            }
+        ],
+        "evasion_score": 96
+    },
+    "forensic_evasion": {
+        "evasion_actions": [
+            "Environment check: PASSED (No Sandbox Detected)",
+            "Timestomp: SUCCESS (Access/Modify times reset to kernel32.dll)"
+        ],
+        "stealth_rating": 99
+    },
+    "global_c2": {
+        "active_c2": [
+            {
+                "protocol": "TOR",
+                "address": "qwerty17733.onion",
+                "status": "Online"
+            },
+            {
+                "protocol": "I2P",
+                "address": "secure100.i2p",
+                "status": "Online"
+            }
+        ],
+        "resilience": 96
+    },
+    "supply_chain_sim": {
+        "compromised_packages": [
+            "react-dom-server-mock",
+            {
+                "pkg": "express-security-271",
+                "vector": "Typosquat",
+                "status": "Published"
+            }
+        ],
+        "impact_score": 96
+    }
+}

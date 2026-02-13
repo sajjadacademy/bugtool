@@ -1,0 +1,11 @@
+{
+    "cloud_enum": {
+        "buckets": [
+            "s3://target-backup"
+        ],
+        "users": [
+            "admin",
+            "dev"
+        ]
+    }
+}

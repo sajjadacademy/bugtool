@@ -1,0 +1,61 @@
+{
+    "recon_passive": {
+        "subdomains": [
+            "api.target.lab",
+            "dev.target.lab",
+            "vpn.target.lab"
+        ],
+        "open_ports": [
+            80,
+            443,
+            8080,
+            22
+        ],
+        "discovered_dirs": [
+            "/admin",
+            "/api/v1",
+            "/.git",
+            "/backup"
+        ],
+        "tech_stack": [
+            "nginx",
+            "Node.js",
+            "Express",
+            "MongoDB"
+        ]
+    },
+    "lab_info": {
+        "id": "lab_clone_nginx_5107",
+        "stack": [
+            "nginx",
+            "Node.js",
+            "Express",
+            "MongoDB"
+        ],
+        "status": "CLONED"
+    },
+    "web_swarm": [
+        {
+            "id": "CVE-2023-XXXX",
+            "severity": "medium",
+            "type": "XSS",
+            "path": "/search?q="
+        },
+        {
+            "id": "SQLi-Generic",
+            "severity": "low",
+            "type": "SQLi",
+            "path": "/api/users/1"
+        },
+        {
+            "id": "RCE-001",
+            "severity": "critical",
+            "type": "Command Injection",
+            "path": "/ping?ip=",
+            "payload": "; cat /etc/passwd"
+        }
+    ],
+    "proofs": [
+        "proofs/RCE-001_xss.png"
+    ]
+}

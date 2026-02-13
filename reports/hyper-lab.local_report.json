@@ -1,0 +1,135 @@
+{
+    "ai_quantum_zt": {
+        "agents": [
+            {
+                "agent": "Agent-1",
+                "path": [
+                    "Recon",
+                    "Scan",
+                    "Exploit"
+                ],
+                "decisions": [
+                    {
+                        "step": "Recon",
+                        "decision": "Target Port 80 found, pivoting to Phase 3"
+                    },
+                    {
+                        "step": "Exploit",
+                        "decision": "LFI detected, using ShellSpawner (Phase 6)"
+                    }
+                ],
+                "status": "Active"
+            },
+            {
+                "agent": "Agent-2",
+                "path": [
+                    "Recon",
+                    "Scan",
+                    "Exploit"
+                ],
+                "decisions": [
+                    {
+                        "step": "Recon",
+                        "decision": "Target Port 80 found, pivoting to Phase 3"
+                    },
+                    {
+                        "step": "Exploit",
+                        "decision": "LFI detected, using ShellSpawner (Phase 6)"
+                    }
+                ],
+                "status": "Active"
+            },
+            {
+                "agent": "Agent-3",
+                "path": [
+                    "Recon",
+                    "Scan",
+                    "Exploit"
+                ],
+                "decisions": [
+                    {
+                        "step": "Recon",
+                        "decision": "Target Port 80 found, pivoting to Phase 3"
+                    },
+                    {
+                        "step": "Exploit",
+                        "decision": "LFI detected, using ShellSpawner (Phase 6)"
+                    }
+                ],
+                "status": "Active"
+            },
+            {
+                "agent": "Agent-4",
+                "path": [
+                    "Recon",
+                    "Scan",
+                    "Exploit"
+                ],
+                "decisions": [
+                    {
+                        "step": "Recon",
+                        "decision": "Target Port 80 found, pivoting to Phase 3"
+                    },
+                    {
+                        "step": "Exploit",
+                        "decision": "LFI detected, using ShellSpawner (Phase 6)"
+                    }
+                ],
+                "status": "Active"
+            },
+            {
+                "agent": "Agent-5",
+                "path": [
+                    "Recon",
+                    "Scan",
+                    "Exploit"
+                ],
+                "decisions": [
+                    {
+                        "step": "Recon",
+                        "decision": "Target Port 80 found, pivoting to Phase 3"
+                    },
+                    {
+                        "step": "Exploit",
+                        "decision": "LFI detected, using ShellSpawner (Phase 6)"
+                    }
+                ],
+                "status": "Active"
+            }
+        ],
+        "ml": {
+            "model_type": "classifier",
+            "poison_ratio": 0.2,
+            "evasion": {
+                "technique": "FGSM",
+                "evasion_success_rate": "90.2%",
+                "perturbed_samples": 10
+            },
+            "poisoning": {
+                "attack": "Label Flipping / Backdoor Trigger",
+                "accuracy_drop": "15.4%",
+                "poisoned_samples": 200
+            }
+        },
+        "quantum": {
+            "algorithm": "Shor's",
+            "qubits_estimated": 2048,
+            "feasibility": "Low (Requires fault-tolerant QC)",
+            "factoring_time_sim": "2 hours",
+            "circuit_poc": "OPENQASM 2.0; include \"qelib1.inc\"; qreg q[4]; creg c[4]; h q[0]; ..."
+        },
+        "zt": {
+            "profile": "istio",
+            "vulnerabilities": [
+                "Permissive PeerAuthentication (mTLS disabled in namespace)",
+                "Over-privileged Sidecar API permissions",
+                "Long-lived SPIFFE IDs"
+            ],
+            "bypass": {
+                "attack": "Identity Impersonation",
+                "bypassed": "Istio RBAC Policy",
+                "target": "Authn-Service"
+            }
+        }
+    }
+}

@@ -1,0 +1,10 @@
+cmd.php
+shell.php
+c99.php
+b374k.php
+shell.asp
+cmd.asp
+shell.jsp
+cmd.jsp
+webshell.php
+backdoor.php

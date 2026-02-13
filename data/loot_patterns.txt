@@ -1,0 +1,6 @@
+SSH_Key: -----BEGIN OPENSSH PRIVATE KEY-----
+AWS_Key: AKIA[0-9A-Z]{16}
+Google_API: AIza[0-9A-Za-z\\-_]{35}
+Password_Assign: password\s*=\s*['"][^'"]*['"]
+DB_Conn: mysql:\/\/.*:.*@
+Shadow_Hash: \$6\$[a-zA-Z0-9.\/]+\$[a-zA-Z0-9.\/]+

@@ -1,0 +1,9 @@
+/etc/passwd
+/etc/shadow
+/etc/hosts
+/home/*/.ssh/id_rsa
+/home/*/.bash_history
+/var/www/html/config.php
+/var/www/html/wp-config.php
+C:\Windows\System32\drivers\etc\hosts
+C:\Users\*\Appdata\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt
